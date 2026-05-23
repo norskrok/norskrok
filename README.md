@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Islam 👋
 
-<!--
-**norskrok/norskrok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## QA Engineer
 
-Here are some ideas to get you started:
+I am focused on software quality assurance and test automation.  
+Currently studying and practicing manual and automated testing, including web, mobile and API testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy finding defects, improving product quality and building reliable test solutions.
+
+---
+
+## 🛠 Tech Stack
+
+### Testing
+- Manual Testing
+- Regression Testing
+- UI Testing
+- API Testing
+- Mobile Testing
+- Smoke Testing
+
+### Tools & Technologies
+- Java
+- Selenium WebDriver
+- REST Assured
+- Postman
+- JUnit
+- Maven
+- Git
+- GitHub
+- SQL
+- DevTools
+
+### Databases
+- PostgreSQL
+- MySQL
+
+---
+
+## 📚 Education
+
+- Yandex Practicum — QA Engineer: from Manual Testing to Automation
+
+---
+
+## 📫 Contact Me
+
+- Telegram: https://t.me/norskrok
+- GitHub: https://github.com/norskrok
+- HeadHunter: https://astana.hh.kz/resume/1fea222dff0f8b7d330039ed1f565556306d33
+- LinkedIn: https://www.linkedin.com/in/islam-kitarov-159516377
+
+---
+
+## 🚀 Current Status
+
+Open to QA Engineer opportunities.
