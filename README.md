@@ -3,9 +3,9 @@
 ## QA Engineer
 
 I am focused on software quality assurance and test automation.  
-Currently studying and practicing manual and automated testing, including web, mobile and API testing.
+Currently studying and practicing manual and automated testing, including web, mobile, and API testing.
 
-I enjoy finding defects, improving product quality and building reliable test solutions.
+I enjoy finding defects, improving product quality, and building reliable test solutions.
 
 ---
 
@@ -48,7 +48,7 @@ I enjoy finding defects, improving product quality and building reliable test so
 - Telegram: https://t.me/norskrok
 - GitHub: https://github.com/norskrok
 - HeadHunter: https://astana.hh.kz/resume/1fea222dff0f8b7d330039ed1f565556306d33
-- LinkedIn: https://www.linkedin.com/in/islam-kitarov-159516377
+- LinkedIn: https://www.linkedin.com/in/islam-kitarov-qa/
 
 ---
 
